@@ -1,0 +1,8 @@
+{
+  "name": "WHITEOUT",
+  "description": "폭설에 뒤덮인 3D 세계를 온풍기와 열융해 장비로 직접 제설하며 복구하는 1인칭 싱글 플레이 3D 제설 시뮬레이터 게임",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
