@@ -5,6 +5,7 @@ import path from 'path';
 import {defineConfig} from 'vite';
 
 export default defineConfig(() => {
+  base: '/WHITEOUT/'
   return {
     plugins: [
       react(),
@@ -48,3 +49,4 @@ export default defineConfig(() => {
     },
   };
 });
+
